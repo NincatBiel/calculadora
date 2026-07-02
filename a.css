@@ -1,0 +1,80 @@
+:root{
+    --background: aliceblue;
+    
+    --calculadora-background: white;
+    
+    --result-text-color: green;
+    
+    --button-text-color: white;
+    --button-background: darkgreen;
+    --button-background-hover: green;
+    
+
+    --font-size: 50px;
+    font-family: Arial;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+
+    background-color: var(--background);
+    
+    font-size: var(--font-size);
+}
+
+.calculadora{
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--calculadora-background);
+    
+    
+    width: 50%;
+    height: 80%;
+    
+    padding: 10px 20px;
+    margin: auto;
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 1px;
+    box-shadow: 2px 3px 5px 0px rgba(0, 0, 0, 0.500);
+    
+}
+
+.gridrow{
+    min-width: fit-content;
+    min-height: fit-content;
+    flex-direction: row;
+    display: flex;
+}
+
+#total{
+    margin-right: 0;
+    margin-left: auto;
+
+}
+
+button{
+    font-size: var(--font-size);
+    cursor: pointer;
+    border-width: 0px;
+    border-style: solid;
+    background-color: var(--button-background);
+    color: var(--button-text-color);
+
+
+    width: 30%;
+    min-width: fit-content;
+    
+    height: 40%;
+    min-height: fit-content;
+
+}
+
+button:hover{
+    background-color: var(--button-background-hover);
+}
